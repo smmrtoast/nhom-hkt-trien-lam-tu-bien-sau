@@ -1,4 +1,20 @@
 document.addEventListener("DOMContentLoaded", () => {
+
+// Màn chào: sau khi người dùng nhấn nút, chuyển vào trang chủ.
+  document.body.classList.add("intro-open");
+  const introScreen = document.getElementById("introScreen");
+  const enterSite = document.getElementById("enterSite");
+  if (introScreen && enterSite) {
+    enterSite.addEventListener("click", () => {
+      introScreen.classList.add("is-dismissed");
+      document.body.classList.remove("intro-open");
+      window.setTimeout(() => introScreen.remove(), 1100);
+      document.querySelectorAll("[data-reveal]").forEach((el) => el.classList.add("is-visible"));
+    });
+  } else {
+    document.body.classList.remove("intro-open");
+  }
+
   // 1. Tạo hiệu ứng bong bóng tự nhiên như dòng khí thật dưới đáy biển:
   // Kết hợp hạt li ti tầng sâu, bong bóng đơn lẻ và các cụm bọt nhỏ nổi theo lực đẩy Ác-si-mét
   const bubblesContainer = document.querySelector(".bubbles-container");
@@ -188,6 +204,84 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     });
   }
+
+
+const images = document.querySelectorAll(".gallery img");
+
+const lightbox = document.getElementById("lightbox");
+const lightboxImg = document.getElementById("lightbox-img");
+
+const closeBtn = document.querySelector(".close");
+const prevBtn = document.querySelector(".prev");
+const nextBtn = document.querySelector(".next");
+
+let currentIndex = 0;
+
+// Mở ảnh
+images.forEach((img, index) => {
+    img.addEventListener("click", () => {
+        currentIndex = index;
+        showImage();
+        lightbox.style.display = "flex";
+    });
+});
+
+// Hiển thị ảnh hiện tại
+function showImage() {
+    lightboxImg.src = images[currentIndex].src;
+}
+
+// Đóng ảnh
+closeBtn.addEventListener("click", () => {
+    lightbox.style.display = "none";
+});
+
+// Ảnh tiếp theo
+nextBtn.addEventListener("click", () => {
+    currentIndex++;
+
+    if (currentIndex >= images.length) {
+        currentIndex = 0;
+    }
+
+    showImage();
+});
+
+// Ảnh trước đó
+prevBtn.addEventListener("click", () => {
+    currentIndex--;
+
+    if (currentIndex < 0) {
+        currentIndex = images.length - 1;
+    }
+
+    showImage();
+});
+
+// Đóng khi nhấn ra ngoài ảnh
+lightbox.addEventListener("click", (e) => {
+    if (e.target === lightbox) {
+        lightbox.style.display = "none";
+    }
+});
+
+// Điều khiển bằng bàn phím
+document.addEventListener("keydown", (e) => {
+    if (lightbox.style.display === "flex") {
+        if (e.key === "Escape") {
+            lightbox.style.display = "none";
+        }
+
+        if (e.key === "ArrowRight") {
+            nextBtn.click();
+        }
+
+        if (e.key === "ArrowLeft") {
+            prevBtn.click();
+        }
+    }
+});
+
 
   // Tự động phát nhạc ngay khi người dùng chạm/click lần đầu vào trang (hoặc giữ trạng thái khi chuyển trang)
   const unlockAutoPlay = () => {
