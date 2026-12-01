@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trang Chủ | Triển Lãm Từ Đáy Biển - Nguyễn Lộc</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Luồng bọt khí chuyển động duy nhất -->
+  <div class="bubbles-container" aria-hidden="true"></div>
+
+  <!-- Thanh điều hướng chung -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="brand neon-ocean-text">TỪ ĐÁY BIỂN</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Mở menu">Menu</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Trang chủ</a></li>
+        <li><a href="tac-gia.html">Tác giả</a></li>
+        <li><a href="tac-pham.html">Tác phẩm</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <h1><span class="neon-ocean-text">TỪ ĐÁY BIỂN</span></h1>
+      <p>Bài tập giữa kỳ &amp; phân tích Mỹ học tại Bảo tàng Mỹ thuật về triển lãm của tác giả Nguyễn Lộc.</p>
+      <div class="hero-actions">
+        <a href="tac-pham.html" class="btn btn-primary">Khám phá tác phẩm</a>
+        <a href="#hanh-trinh-trai-nghiem" class="btn btn-outline">Hành trình trải nghiệm</a>
+      </div>
+    </section>
+
+    <!-- Mục 1: Giới thiệu sơ lược về địa điểm và đối tượng khảo sát -->
+    <section class="section-card" style="padding-bottom: 1.15rem;">
+      <h2 class="section-title">Lý do chọn đối tượng khảo sát</h2>
+
+      <div>
+        <h3 class="sub-heading" style="margin-top: 0;">Lý do chọn bảo tàng</h3>
+        <p>Mang dấu ấn lịch sử và giá trị di sản: là tư dinh của doanh nhân gốc Hoa nổi tiếng Hứa Bổn Hòa, do kiến trúc sư người Pháp Rivera thiết kế từ năm 1929 và hoàn thành năm 1934. Đến năm 1987, tòa nhà được chuyển đổi công năng thành Bảo tàng Mỹ thuật TP. Hồ Chí Minh và được công nhận là Di tích kiến trúc nghệ thuật cấp Thành phố vào năm 2012.</p>
+        <p style="margin-top: 0.75rem;">Kiến trúc giao thoa Đông – Tây đặc sắc: Tòa nhà kết hợp hài hòa giữa phong cách Baroque cổ điển châu Âu và các chi tiết trang trí truyền thống Á Đông, tạo nên giá trị nghiên cứu cao về bố cục, vật liệu và ngôn ngữ thẩm mỹ.</p>
+
+        <div class="media-placeholder has-image" style="margin-top: 1rem; height: 450px;">
+          <img src="assets/images/bao-tang1.jpg" alt="Toàn cảnh Bảo tàng Mỹ thuật TP.HCM">
+        </div>
+      </div>
+
+      <div class="grid-2" style="margin-top: 1.5rem;">
+        <div>
+          <h3 class="sub-heading" style="margin-top: 0;">Lý do chọn triển lãm “TỪ BIỂN SÂU”:</h3>
+          <p>Nhóm chọn chủ đề đại dương vì vẻ đẹp kỳ thú của hệ sinh thái biển mang lại nguồn cảm hứng lớn về thẩm mỹ, không gian và thị giác. Đồng thời, trước thực trạng rác thải nhựa, suy giảm đa dạng sinh học và biến đổi khí hậu, triển lãm giúp người xem khám phá thế giới dưới nước và nâng cao ý thức bảo vệ môi trường biển.</p>
+
+          <h3 class="sub-heading">Địa điểm trưng bày</h3>
+          <p>Số 97A Phó Đức Chính, Phường Bến Thành, Thành phố Hồ Chí Minh.</p>
+          <p style="margin-top: 0.75rem;">Bảo tàng tọa lạc ngay sát khu vực Chợ Bến Thành và gần ga Metro Bến Thành cùng nhiều tuyến xe buýt trung tâm, rất thuận lợi để liên kết tham quan với các công trình văn hóa – lịch sử lân cận như Dinh Độc Lập, Nhà thờ Đức Bà hay Phố đi bộ Nguyễn Huệ.</p>
+        </div>
+
+        <div class="photo-stack">
+          <div class="photo-row-2">
+            <div class="media-placeholder small-box has-image">
+              <img src="assets/images/ly-do1.jpg" alt="Không gian triển lãm Từ Biển Sâu 1">
+            </div>
+            <div class="media-placeholder small-box has-image">
+              <img src="assets/images/ly-do2.jpg" alt="Không gian triển lãm Từ Biển Sâu 2">
+            </div>
+          </div>
+
+          <div class="media-placeholder has-image">
+            <img src="assets/images/bao-tang2.jpg" alt="Không gian kiến trúc bên trong Bảo tàng Mỹ thuật">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mục 2: Kiến trúc không gian & Bố cục trải nghiệm -->
+    <section class="section-card" id="hanh-trinh-trai-nghiem">
+      <h2 class="section-title">Kiến trúc không gian &amp; Bố cục trải nghiệm</h2>
+      
+      <h3 class="sub-heading">Kiến trúc không gian</h3>
+      <p>Về tổng thể, bảo tàng mang vóc dáng uy nghi như một tòa lâu đài châu Âu cổ điển.</p>
+      <p style="margin-top:0.75rem;">Không gian nổi bật dẫn vào triển lãm “TỪ ĐÁY BIỂN” kiến trúc tầng 1:</p>
+
+      <div class="photo-grid-4" style="margin-top: 1.15rem;">
+        <figure class="photo-figure">
+          <div class="media-placeholder compact has-image" style="height: 300px;">
+            <img src="assets/images/sanh.jpg" alt="Không gian tiền sảnh">
+          </div>
+          <figcaption class="photo-caption">Tiền sảnh: không gian rộng, trần cao, không gian thoáng mát, dễ chịu.</figcaption>
+        </figure>
+
+        <figure class="photo-figure">
+          <div class="media-placeholder compact has-image" style="height: 300px;">
+            <img src="assets/images/phong-tranh.jpg" alt="Lối cầu thang dẫn lối">
+          </div>
+          <figcaption class="photo-caption">Hướng sáng: Khu vực hành lang lấy ánh sáng tự nhiên từ dãy cửa sổ. Vào bên trong phòng triển lãm, ánh sáng chủ yếu đến từ việc dùng đèn rọi chiếu thẳng vào tác phẩm để làm nổi bật các tác phẩm.</figcaption>
+        </figure>
+
+        <figure class="photo-figure">
+          <div class="media-placeholder compact has-image" style="height: 400px;">
+            <img src="assets/images/cau-thang.jpg" alt="Hành lang và cửa sổ">
+          </div>
+          <figcaption class="photo-caption">Lối đi dẫn người xem: cầu thang dẫn lên tầng 1 nơi có khu triển lãm. Các phòng thông nhau dẫn đến nhiều góc khác nhau của triển lãm.</figcaption>
+        </figure>
+
+        <figure class="photo-figure">
+          <div class="media-placeholder compact has-image" style="height: 400px;">
+            <img src="assets/images/hanh-lang.jpg" alt="Phòng trưng bày thông nhau">
+          </div>
+          <figcaption class="photo-caption">Bố trí: Các gian phòng thông nhau, chạy dọc theo hành lang. Mảng tường lớn và bằng phẳng giúp treo tranh khổ rộng dễ dàng, phân khu rõ ràng nên dù đông người vẫn giữ được khoảng trống để đứng xem.</figcaption>
+        </figure>
+      </div>
+
+      <h3 class="sub-heading" style="margin-top: 1.75rem;">Bố cục trải nghiệm (5 Zone)</h3>
+      <p>Trong cách thể hiện của ông, các mối quan hệ giữa sinh vật biển như thích nghi, cạnh tranh, cộng sinh, nương tựa gợi liên tưởng đến đời sống xã hội. Những tầng biển sâu vì vậy không chỉ là đối tượng để khám phá bằng thị giác, mà còn trở thành chất liệu để họa sĩ suy ngẫm về con người, hoàn cảnh sống khác nhau, hành trình riêng biệt. Hành trình ấy được thể hiện qua 5 chương: “Đường về”, “Khởi nguồn”, “Biển và những cảnh sắc”, “Lòng biển” và “Ký ức”. Cấu trúc triển lãm đưa người xem từ những điều gần gũi đến thế giới dưới mặt nước, trước khi trở lại với những ký ức đã hình thành nên cách nhìn của tác giả về biển.</p>
+
+      <div class="grid-3" style="margin-top: 0.9rem;">
+        <div class="info-box">
+          <div class="media-placeholder compact has-image" style="margin-bottom: 0.75rem;">
+            <img src="assets/images/zoneA.jpg" alt="Không gian trưng bày Zone A">
+          </div>
+          <h3>Zone A — ĐƯỜNG VỀ</h3>
+          <p>Hành trình trở về với biển cả, nơi khơi gợi những rung cảm và kết nối sâu sắc giữa con người với thiên nhiên.</p>
+        </div>
+
+        <div class="info-box">
+          <div class="media-placeholder compact has-image" style="margin-bottom: 0.75rem;">
+            <img src="assets/images/zoneB.jpg" alt="Không gian trưng bày Zone B">
+          </div>
+          <h3>Zone B — KHỞI NGUỒN</h3>
+          <p>Khám phá những cảm hứng đầu tiên hình thành tình yêu nghệ thuật và nguồn sáng tạo của họa sĩ.</p>
+        </div>
+
+        <div class="info-box">
+          <div class="media-placeholder compact has-image" style="margin-bottom: 0.75rem;">
+            <img src="assets/images/zoneC.jpg" alt="Không gian trưng bày Zone C">
+          </div>
+          <h3>Zone C — BIỂN VÀ NHỮNG CẢNH SẮC</h3>
+          <p>Khắc họa vẻ đẹp đa dạng của đại dương qua màu sắc, ánh sáng và những chuyển động không ngừng của thiên nhiên.</p>
+        </div>
+
+        <div class="info-box">
+          <div class="media-placeholder compact has-image" style="margin-bottom: 0.75rem;">
+            <img src="assets/images/zoneD.jpg" alt="Không gian trưng bày Zone D-E-F">
+          </div>
+          <h3>Zone D-E-F — LÒNG BIỂN</h3>
+          <p>Mở ra thế giới dưới mặt nước với sự phong phú của sinh vật biển cùng những mối quan hệ sinh tồn đầy gắn kết.</p>
+        </div>
+
+        <div class="info-box">
+          <div class="media-placeholder compact has-image" style="margin-bottom: 0.75rem;">
+            <img src="assets/images/zoneG.jpg" alt="Không gian trưng bày Zone G">
+          </div>
+          <h3>Zone G — KÝ ỨC</h3>
+          <p>Lưu giữ những trải nghiệm, cảm xúc và dấu ấn riêng của họa sĩ qua hành trình gắn bó với biển cả.</p>
+        </div>
+      </div>
+
+      <div style="margin-top: 2.25rem;">
+        <h2 class="section-title">Chất liệu nghệ thuật đa phương tiện</h2>
+        <p style="margin-top:0.75rem;">Nguyễn Lộc chưa từng lặn xuống đáy đại dương. Những gì hiện diện trên tranh được ông xây dựng từ tư liệu, quan sát, tìm hiểu và trí tưởng tượng. Ông hình dung mình ở những độ sâu khác nhau để nhìn lên mặt nước, tìm hiểu sự biến đổi của ánh sáng và màu sắc, rồi đưa những hiểu biết ấy vào không gian hội họa. Trí tưởng tượng của người nghệ sĩ luôn đi cùng với nhu cầu tìm hiểu. Ông không cần phải từng đặt chân đến nơi ấy để kể lại nó như một ký ức. Ông tìm cách hiểu nó, rồi tạo ra một đại dương đã đi qua suy nghĩ và cảm nhận của chính mình.</p>
+        <p style="margin-top:0.75rem;">Tình yêu biển của ông gắn với những trải nghiệm đời sống, đặc biệt là quãng thời gian ông gắn bó với vùng biển Cần Giờ. Không tìm kiếm sự rực rỡ thường thấy ở những bức tranh phong cảnh biển, họa sĩ quan tâm đến cảnh sắc thiên nhiên, ký ức, biến đổi diễn ra trong môi trường. Từ những quan sát ấy, thế giới dưới mặt nước trở thành không gian sáng tác xuyên suốt. Trong tranh, biển không dừng lại ở màu xanh hay những chuyển động trên bề mặt, mà mở ra thành nhiều tầng không gian với ánh sáng, bóng tối, màu sắc, sự sống biến đổi theo độ sâu.</p>
+        <p style="margin-top:0.75rem;">Ở vùng nước cạn, ánh sáng tự nhiên, chuyển động của sinh vật tạo nên cảm giác trong trẻo, nhẹ nhàng. Càng đi sâu, không gian càng trầm lắng, những hình hài khác lạ dần xuất hiện. Họa sĩ từng chia sẻ rằng, ở những nơi sâu thẳm nhất, tối nhất của biển khơi, đâu đó vẫn có ánh sáng, ở nơi tĩnh lặng nhất của lòng biển, đâu đó vẫn có âm thanh. Điểm nhìn từ đáy biển cũng làm thay đổi vị trí của con người trong mối quan hệ với thiên nhiên. Con người không còn là chủ thể đứng bên ngoài để quan sát, gọi tên biển cả mà trở nên nhỏ bé giữa một thế giới có những quy luật vận động, sự sống riêng.</p>
+      </div>
+    </section>
+
+    <!-- Mục 3: Ý nghĩa, Thông điệp gốc -->
+    <section class="section-card">
+      <h2 class="section-title">Ý nghĩa, Thông điệp</h2>
+      <h3 class="sub-heading">Thông điệp cốt lõi</h3>
+      <p>Bên cạnh vẻ đẹp và sự phong phú của thế giới dưới nước, triển lãm còn gợi ra một khía cạnh khác của đại dương: những tổn thương môi trường có thể không dễ nhận thấy ngay trên bề mặt. Trong các tác phẩm được giới thiệu, rác thải, biến đổi khí hậu, xáo trộn của môi trường xuất hiện bên cạnh cảnh sắc tự nhiên. Các chi tiết này không được đặt thành một lời cảnh báo trực diện, mà cùng tồn tại với vẻ đẹp của biển, tạo nên sự đối lập giữa sức sống đại dương và những tác động mà môi trường đang phải đối mặt. Cách thể hiện ấy tạo khoảng trống để người xem tự đặt câu hỏi về mối quan hệ giữa con người và biển. Đại dương cung cấp nguồn sống, tài nguyên và nhiều giá trị sinh thái, kinh tế, văn hóa nhưng những giá trị đó không đồng nghĩa với khả năng chịu đựng vô hạn trước các tác động từ hoạt động của con người, sự biến đổi của tự nhiên.</p>
+      <p style="margin-top: 0.75rem;">Với chủ đề biển, giá trị triển lãm không chỉ nằm ở việc tái hiện cảnh sắc thiên nhiên, mà còn ở khả năng mở rộng cách nhìn của người xem. Khi đại dương được nhìn từ đáy nước hướng lên, những điều vốn quen thuộc trở nên khác biệt; vẻ đẹp không tách rời sự mong manh của hệ sinh thái, còn sự sống không thể được nhìn nhận độc lập với môi trường duy trì nó. Tác phẩm còn truyền tải thông điệp ý nghĩa về bảo vệ môi trường biển, củng cố tình yêu biển, đảo quê hương, đồng thời khơi dậy ý thức về chủ quyền biển, đảo thiêng liêng của Tổ quốc.</p>
+    </section>
+  </main>
+
+  <!-- Trình phát âm thanh đại dương -->
+  <div class="audio-widget">
+    <audio id="bgAudio" loop src="assets/audio/am-thanh-bien.mp3"></audio>
+    <span id="audioStatusText">Âm thanh biển: Đang tắt</span>
+    <button class="audio-btn" id="audioToggleBtn">Bật âm</button>
+  </div>
+
+  <footer>
+    Bài tập giữa kỳ môn Mỹ học — Khảo sát Triển lãm <span class="neon-ocean-text">"Từ Đáy Biển"</span> của tác giả Nguyễn Lộc tại Bảo tàng Mỹ thuật.
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
