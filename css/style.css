@@ -202,9 +202,25 @@ main {
     letter-spacing: 1px;
     margin-bottom: 15px;
 }
+/* Chỉnh kích thước chữ trên điện thoại */
+@media screen and (max-width: 768px) {
+    .banner-text h1 {
+        font-size: 28px;
+        letter-spacing: 0.5px;
+        margin-bottom: 10px;
+    }
+}
 
 .banner-text p {
     font-size: 20px;
+}
+/* Chỉnh kích thước chữ trên điện thoại */
+@media screen and (max-width: 768px) {
+    .banner-text p {
+        font-size: 12px;
+        letter-spacing: 0.5px;
+        margin: 0 10px;
+    }
 }
 
 
@@ -835,9 +851,9 @@ body.intro-open { overflow: hidden; }
 }
 @media (max-width: 520px) {
   .intro-mosaic { inset: 17% 5%; grid-template-columns: repeat(2, 1fr); grid-template-rows: repeat(3, 1fr); }
-  .intro-copy h1 { font-size: clamp(3.2rem, 16vw, 5rem); }
-  .intro-kicker { letter-spacing: .12em; }
-  .intro-enter { font-size: .9rem; }
+  .intro-copy h1 { font-size: 45px; }
+  .intro-kicker { font-size:20px; letter-spacing: .12em; }
+  .intro-enter { font-size: 15px; }
   .audio-widget { right: .6rem; bottom: .6rem; font-size: .75rem; }
   .photo-row-2 { grid-template-columns: repeat(2, 1fr); }
 }
@@ -970,4 +986,61 @@ body { background: radial-gradient(ellipse at 62% 18%, #5d9ed5 0%, #193e82 45%, 
   .grid-2--bi {
     grid-template-columns: 1fr;
   }
+}
+
+@media screen and (max-width: 768px) {
+    p {
+        color: #ffffff;
+    }
+
+    #audioStatusText {
+        color: #58d5e8;
+    }
+
+}/* VIDEO - GIAO DIỆN ĐIỆN THOẠI */
+
+@media screen and (max-width: 768px) {
+
+    /* Căn giữa toàn bộ khu vực video */
+    .video-feature {
+        width: 100%;
+        max-width: 100%;
+        margin: 30px auto;
+        padding: 0 15px;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* Căn giữa dòng chữ */
+    .video-heading {
+        width: 100%;
+        text-align: center;
+    }
+
+    .video-heading .eyebrow {
+        width: 100%;
+        font-size: 16px;
+        line-height: 1.5;
+        text-align: center;
+        margin: 0 auto 15px;
+    }
+
+    /* Căn giữa khung video */
+    .video-frame {
+        width: 100%;
+        max-width: 100%;
+        margin: 0 auto;
+        border-radius: 10px;
+        overflow: hidden;
+    }
+
+    .exhibition-video {
+        width: 100%;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+    }
+
 }
